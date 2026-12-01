@@ -3,7 +3,7 @@
   "active_positions": [],
   "historical_trades": [],
   "total_equity": 500000,
-  "last_update": "2026-11-27T19:52:27.428805",
+  "last_update": "2026-12-01T00:01:25.284020",
   "system_signals_log": [
     {
       "ticker": "360ONE.NS",
@@ -4234,6 +4234,21 @@
       "sma50": 244.93260009765626,
       "status": "PENDING",
       "timestamp": "2026-11-27T19:52:26.608791"
+    },
+    {
+      "ticker": "HEG.NS",
+      "symbol": "HEG",
+      "heatmap_sector": "Capital Goods",
+      "company_name": "HEG Limited",
+      "action": "BUY",
+      "price": 285.7900085449219,
+      "quantity": 174,
+      "allocated_capital": 49727.461486816406,
+      "reason": "New Breakout Setup",
+      "sma20": 270.35449981689453,
+      "sma50": 245.90440032958983,
+      "status": "PENDING",
+      "timestamp": "2026-12-01T00:01:24.639697"
     }
   ],
   "user_execution_log": []
