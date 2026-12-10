@@ -3,7 +3,7 @@
   "active_positions": [],
   "historical_trades": [],
   "total_equity": 500000,
-  "last_update": "2026-12-08T22:19:09.017478",
+  "last_update": "2026-12-10T01:19:25.169303",
   "system_signals_log": [
     {
       "ticker": "360ONE.NS",
@@ -4684,6 +4684,51 @@
       "sma50": 449.8369995117188,
       "status": "PENDING",
       "timestamp": "2026-12-08T22:19:08.036397"
+    },
+    {
+      "ticker": "ARTEMISMED.NS",
+      "symbol": "ARTEMISMED",
+      "heatmap_sector": "Pharma & Healthcare",
+      "company_name": "Artemis Medicare Services Limited",
+      "action": "BUY",
+      "price": 340.20001220703125,
+      "quantity": 146,
+      "allocated_capital": 49669.20178222656,
+      "reason": "New Breakout Setup",
+      "sma20": 330.6224990844727,
+      "sma50": 318.982001953125,
+      "status": "PENDING",
+      "timestamp": "2026-12-10T01:19:24.089727"
+    },
+    {
+      "ticker": "HEG.NS",
+      "symbol": "HEG",
+      "heatmap_sector": "Capital Goods",
+      "company_name": "HEG Limited",
+      "action": "BUY",
+      "price": 372.29998779296875,
+      "quantity": 134,
+      "allocated_capital": 49888.19836425781,
+      "reason": "New Breakout Setup",
+      "sma20": 299.99449768066404,
+      "sma50": 262.2257992553711,
+      "status": "PENDING",
+      "timestamp": "2026-12-10T01:19:24.414634"
+    },
+    {
+      "ticker": "ICICIPRULI.NS",
+      "symbol": "ICICIPRULI",
+      "heatmap_sector": "Banking & Finance",
+      "company_name": "ICICI Prudential Life Insurance Company Limited",
+      "action": "BUY",
+      "price": 467.0,
+      "quantity": 107,
+      "allocated_capital": 49969.0,
+      "reason": "New Breakout Setup",
+      "sma20": 466.35250091552734,
+      "sma50": 449.48699951171875,
+      "status": "PENDING",
+      "timestamp": "2026-12-10T01:19:24.442817"
     }
   ],
   "user_execution_log": []
